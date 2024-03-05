@@ -1,5 +1,3 @@
-<img src="https://github.com/OER-WEB-TEAM/design-system--drupal-theme/assets/56647386/b784fc5a-2203-4b36-8461-24a793b03b81" align="right" /> 
-
 ## A Prescriptive Approach
 
 The Design-System offers a <u>prescriptive</u> approach towards web design and development. With an integrated pipeline of web-technologies, this solution will accompany the stakeholder through all the steps of the development cycle, with the goal of delivering accessible, scalable, and easy-to-maintain web applications.
