@@ -2,4 +2,4 @@
 
 ### The Design-System is a <u>prescriptive</u> solution towards web design and development.
 
- With an integrated pipeline of technologies, the system will accompany each stakeholder through all the steps of the development cycle, with the goal of delivering accessible, scalable, and easy-to-maintain web applications.
+With an integrated pipeline of web-technologies, the system will accompany the stakeholder through all the steps of the development cycle, with the goal of delivering accessible, scalable, and easy-to-maintain web applications.
