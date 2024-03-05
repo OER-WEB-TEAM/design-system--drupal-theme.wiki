@@ -6,7 +6,14 @@ With an integrated pipeline of web-technologies, the system will accompany the s
 
 ### Problem Statement
 
-Within a business reality in which many websites and web applications are managed, long-term questions arise:
-* How do we standardize our web development process?
+Within a business reality in which many websites and web applications have to be created, managed, and maintained over long periods of time, several business and technical challenges arise:
+* How do we standardize our web development process for new applications/websites?
+* How do we reduce the many different technologies that permeate our existing application base?
+* How do we reduce the learning curve associated with new technologies for our developers/designers?
+* Where is the industry at the moment?
+* Where will the industry be in 5 years, and where will our applications be then?
+
+Furthermore, within a Government organization, additional requirements need to be addressed:
 * How do we comply with government accessibility regulations (508)?
-* How do we
+* How do we comply with federal requirements towards data analytics?
+* What are the federal privacy & security policies?
