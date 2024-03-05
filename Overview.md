@@ -1,10 +1,10 @@
 <img src="https://github.com/OER-WEB-TEAM/design-system--drupal-theme/assets/56647386/b784fc5a-2203-4b36-8461-24a793b03b81" align="right" /> 
 
-### A Prescriptive Approach
+## A Prescriptive Approach
 
 The Design-System offers a <u>prescriptive</u> approach towards web design and development. With an integrated pipeline of web-technologies, this solution will accompany the stakeholder through all the steps of the development cycle, with the goal of delivering accessible, scalable, and easy-to-maintain web applications.
 
-### Problem Statement
+## Problem Statement
 
 Within a business reality that requires many websites and web applications to be created, managed, and maintained over long periods of time, several business and technological challenges arise:
 * How do we standardize our web development process for new applications/websites?
@@ -22,4 +22,4 @@ Furthermore, within a Government organization, additional requirements need to b
 * How do we comply with federal requirements towards data analytics?
 * What are the federal privacy & security policies?
 
-### Proposed Solution
+## Proposed Solution
