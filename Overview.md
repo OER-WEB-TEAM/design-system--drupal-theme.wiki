@@ -1,7 +1,5 @@
-<img src="https://github.com/OER-WEB-TEAM/design-system--drupal-theme/assets/56647386/33f87b57-0739-4573-ae2e-d2e7ba5a3263" style="float: right;"> 
-### The Design-System is a prescriptive solution towards web design and development.
+<img src="https://github.com/OER-WEB-TEAM/design-system--drupal-theme/assets/56647386/b784fc5a-2203-4b36-8461-24a793b03b81" align="right" /> 
+
+### The Design-System is a <u>prescriptive</u> solution towards web design and development.
 
  With an integrated pipeline of technologies, the system will accompany each stakeholder through all the steps of the development cycle, with the goal of delivering accessible, scalable, and easy-to-maintain web applications.
-
-
-
