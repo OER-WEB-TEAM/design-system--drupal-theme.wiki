@@ -43,10 +43,16 @@ Being a government organization, we must comply with some of the regulations and
 This strategy is actually discussed on USWDS itself, under the section "[Adopt USWDS Incrementally](https://designsystem.digital.gov/how-to-use-uswds/#adopt-uswds-incrementally)". Our codebase of choice will be powered by Bootstrap, which we will use to implement the guidance, and design principles outlines on the USWDS website.
 
 Bootstrap is a very popular open-source CSS framework, that has been around for over a decade now. It has permeated the market, and fundamentally changed the way developers and designers approach the problem of standardizing web applications. By using Bootstrap as our codebase we introduce several benefits:
+
 * The huge popularity of the framework reduces the associated learning-curve: most developers/designers are already somewhat familiar with it.
 * Having a large community makes it easier to find articles, documentations, and custom implementations.
+<img src="https://github.com/OER-WEB-TEAM/design-system--drupal-theme/assets/56647386/e75f03fd-8e0a-4bdd-9be7-464263e23738" align="right" />
+
 * Large groups of developers maintain Bootstrap integrations with other software, making it more reliable/stable/secure on the long run.
 * Bootstrap fundamental structure has always been back-compatible, reducing the risk of breaking software that goes through update processes.
 
+
+
 Find on [this article](https://www.wappalyzer.com/compare/uswds-vs-bootstrap/) a comparison between USWDS and Bootstrap.
+
 
