@@ -36,6 +36,17 @@ It became evident in no-time, that despite being a government vetted solution, U
 * Developers and Designers would have to learn and work in parallel between the most widely used technologies in the industry as well as USWDS, effectively doubling the efforts, rather than reducing them.
 
 ## Solution
+<img src="https://github.com/OER-WEB-TEAM/design-system--drupal-theme/assets/56647386/3d1f68b6-2e73-490b-829e-3d4dd3ae6501" align="right" />
 
 Being a government organization, we must comply with some of the regulations and design principles outlined on USWDS. Therefore, we've decided to adhere to such regulations for everything that concerns visual aspects of a website (UI), user experience (UX), its accessibility features, etc. At the same time, however, we have agreed on not using their codebase, and instead use a more widespread technology for the development of our Design-System.
+
+This strategy is actually discussed on USWDS itself, under the section "[Adopt USWDS Incrementally](https://designsystem.digital.gov/how-to-use-uswds/#adopt-uswds-incrementally)". Our codebase of choice will be powered by Bootstrap, which we will use to implement the guidance, and design principles outlines on the USWDS website.
+
+Bootstrap is a very popular open-source CSS framework, that has been around for over a decade now. It has permeated the market, and fundamentally changed the way developers and designers approach the problem of standardizing web applications. By using Bootstrap as our codebase we introduce several benefits:
+* The huge popularity of the framework reduces the associated learning-curve: most developers/designers are already somewhat familiar with it.
+* Having a large community makes it easier to find articles, documentations, and custom implementations.
+* Large groups of developers maintain Bootstrap integrations with other software, making it more reliable/stable/secure on the long run.
+* Bootstrap fundamental structure has always been back-compatible, reducing the risk of breaking software that goes through update processes.
+
+Find on [this article](https://www.wappalyzer.com/compare/uswds-vs-bootstrap/) a comparison between USWDS and Bootstrap.
 
