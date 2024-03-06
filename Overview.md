@@ -20,7 +20,7 @@ Furthermore, within a Government organization, additional requirements need to b
 * How do we comply with federal requirements towards data analytics?
 * What are the federal privacy & security policies?
 
-## Proposed Solution
+## Why not USWDS
 
 Being a government organization that needs to solve the issues above, the logical decision would be to fully adopt tools and frameworks already provided by some third-party government agency specialized with solving the issue at hand. In the case of web-application development, the perfect candidate would appear to be the [U.S. Web Design System (USWDS)](https://designsystem.digital.gov/).
 
@@ -32,4 +32,8 @@ It became evident in no-time, that despite being a government vetted solution, U
 * Risky to deploy USWDS integrations with other software (e.g. USWDS + Drupal), as it may lead to unstable, deprecated technology in the future
 * Being a federal adoption and adaptation to W3C standards, USWDS lags behind the evolution of the underlying technology and industry
 * Developers and Designers would have to learn and work in parallel between the most widely used technologies in the industry as well as USWDS, effectively doubling the efforts, rather than reducing them.
+
+## Solution
+
+After evaluating all pros and cons, it
 
