@@ -1,7 +1,7 @@
 blah blah blah
 
-### Dependencies
+## Dependencies
 
-### Installation
+## Installation
 
-### Update Process
+## Update Process
