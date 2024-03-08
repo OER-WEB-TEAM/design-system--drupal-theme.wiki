@@ -4,4 +4,6 @@ blah blah blah
 
 ## Installation
 
-## Update Process
+## Development Pipeline
+
+## Release Process
