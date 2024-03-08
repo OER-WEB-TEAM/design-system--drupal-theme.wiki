@@ -14,7 +14,7 @@ Our [https://styleguide.od.nih.gov/](https://styleguide.od.nih.gov/) website - b
 On Drupal, our Design-System takes the form of a installable theme. This is how the structure works:
 <div align="center">
 
-![image](https://github.com/OER-WEB-TEAM/design-system--drupal-theme/assets/56647386/7f5d5a55-2a70-4246-9b29-384c0896bb10)
+![image](https://github.com/OER-WEB-TEAM/design-system--drupal-theme/assets/56647386/54bb8ad2-bd3e-45b0-a181-18535e491890)
 
 </div>
 Bootstrap + NIHOD5 _are_ the Design-System, whereas NIHOD5 Subtheme is the variation a web-developer may need for their website. We will go in depth for each of these.
