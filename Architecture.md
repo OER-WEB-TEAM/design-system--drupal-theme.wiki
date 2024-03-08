@@ -1,1 +1,2 @@
-asd
+## Multiple Implementations
+As mentioned in the [Overview](https://github.com/OER-WEB-TEAM/design-system--drupal-theme/wiki/Overview#solution) section, different technologies are used to produce out Design-System. Yet, the design system in itself is not a deployable
