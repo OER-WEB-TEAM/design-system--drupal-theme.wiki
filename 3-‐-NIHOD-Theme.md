@@ -1,5 +1,4 @@
-blah blah blah
-
+Now let's take a look at the working structure of our NIHOD Design System theme for Drupal.
 ## Dependencies
 
 ## Installation
