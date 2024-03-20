@@ -26,7 +26,7 @@ Issues are organized into [milestones](https://github.com/OER-WEB-TEAM/design-sy
 
 ### Issue Tracker
 A general overview of the project lifecycle can be found under the [Issue Tracker](https://github.com/orgs/OER-WEB-TEAM/projects/3). The default view is grouped by milestones so that the progress is displayed in a chronological order.
-<br><br>
+<br><br><br>
 
 ## Release Process
 When every issue in a milestone are completed, a new release can be created. When drafting a new release it is important to:
@@ -35,7 +35,27 @@ When every issue in a milestone are completed, a new release can be created. Whe
 * In the description outline and reference all the issues addressed in the milestone for that release. (You can edit a previous release to copy/paste the template).
 
 ### CD/CI Pipeline
-When a new release is published, a couple of [GitHub actions](https://github.com/OER-WEB-TEAM/design-system--drupal-theme/actions) will kick-in automatically:
-* Release | Add Assets
-* Release | API feed JSON to XML converter
+When a new release is published, a couple of workflows in [GitHub actions](https://github.com/OER-WEB-TEAM/design-system--drupal-theme/actions) will kick-in automatically to complement the release with all that is necessary to push updated to all Drupal instances.
+
+### Workflow -- Release | Add Assets
+This [workflow](https://github.com/OER-WEB-TEAM/design-system--drupal-theme/blob/5.x.x/.github/workflows/release-addassets.yml) creates deployable binaries suitable for Drupal updates. Pseudocode:
+1. Triggers on a published release event
+1. Deploys Virtual Machine with Ubuntu OS
+1. Checks-out repository on VM
+1. Packages up repository files into a .zip file
+1. Packages up repository files into a .gzip file (with extension .tar.gz)
+1. Adds files to current release
+1. Destroy VM
+
+### Workflow -- Release | API feed JSON to XML converter
+This [workflow](https://github.com/OER-WEB-TEAM/design-system--drupal-theme/blob/5.x.x/.github/workflows/release-json2xml_v5.yml) converts the JSON /releases api response into XML format suitable for Drupal update checker. Pseudocode:
+1. Triggers on `Release | Add Assets` workflow completion
+1. Deploys Virtual Machine with Ubuntu OS
+1. Checks-out repository on VM
+1. Set up Python on VM
+1. Runs a python script: [json2xml.py](https://github.com/OER-WEB-TEAM/design-system--drupal-theme/blob/5.x.x/.github/releases-feed/nihod5/json2xml.py) that converts the GitHub release feed into XML format needed for Drupal projects. This XML file is stored in the repository
+1. Commit/Push changes to XML file
+1. Destroy VM
+
+
 
