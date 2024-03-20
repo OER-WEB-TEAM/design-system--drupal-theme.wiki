@@ -1,6 +1,7 @@
 ## A Prescriptive Approach
 
 The Design-System offers a <u>prescriptive</u> approach towards web design and development. With an integrated pipeline of web-technologies, this solution will accompany the stakeholder through all the steps of the development cycle, with the goal of delivering accessible, scalable, and easy-to-maintain web applications.
+<br><br>
 
 ## Problem Statement
 
@@ -19,6 +20,7 @@ Furthermore, within a Government organization, additional requirements need to b
 * How do we comply with government accessibility regulations (508)?
 * How do we comply with federal requirements towards data analytics?
 * What are the federal privacy & security policies?
+<br><br>
 
 ## Why not USWDS
 
@@ -34,6 +36,7 @@ It became evident in no-time, that despite being a government vetted solution, U
 * How long the LTS would be for each of their version branches
 * Being a federal adoption and adaptation to W3C standards, USWDS lags behind the evolution of the underlying technology and industry
 * Developers and Designers would have to learn and work in parallel between the most widely used technologies in the industry as well as USWDS, effectively doubling the efforts, rather than reducing them.
+<br><br>
 
 ## Solution
 <img src="https://github.com/OER-WEB-TEAM/design-system--drupal-theme/assets/56647386/3d1f68b6-2e73-490b-829e-3d4dd3ae6501" align="right" />
