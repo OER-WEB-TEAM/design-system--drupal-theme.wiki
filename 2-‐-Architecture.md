@@ -8,7 +8,7 @@ The result, is a handbook on how to approach the problem of web-development in a
 In our case, most of our websites/applications are built and hosted through Drupal CMS, with some implementations being carried out in ReactJS (a popular JavaScript library).
 
 Our [https://styleguide.od.nih.gov/](https://styleguide.od.nih.gov/) website - built in Drupal - explains how to implement the Design-System on other Drupal installations. However, nothing prevents you from reading through the design principles, and apply them to any other reality you want.
-<br><br><br><br>
+<br><br><br>
 
 ## Drupal Architecture
 On Drupal, our Design-System takes the form of a installable theme. This is how the structure works:
