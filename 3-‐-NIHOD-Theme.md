@@ -38,7 +38,7 @@ When all issues in a milestone are completed, a new release can be created. Befo
 * The release title must be in the form `NIHOD{major version number} - {tag version}`. E.g.: `NIHOD5 - 1.2.3`.
 * In the description outline and reference all the issues addressed in the milestone for that release. (You can edit a previous release to copy/paste the template).
 
-### CD/CI Pipeline
+### CD/CI
 When a new release is published, a couple of workflows in [GitHub actions](https://github.com/OER-WEB-TEAM/design-system--drupal-theme/actions) will kick-in automatically to complement the release with all that is necessary to push updated to all Drupal instances.
 
 ### Workflow -- Release | Add Assets
