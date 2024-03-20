@@ -29,7 +29,7 @@ A general overview of the project lifecycle can be found under the [Issue Tracke
 <br><br><br>
 
 ## Release Process
-When every issue in a milestone are completed, a new release can be created. When drafting a new release it is important to:
+When all issues in a milestone are completed, a new release can be created. Before drafting a new release, make sure to update the [theme.info.yml](https://github.com/OER-WEB-TEAM/design-system--drupal-theme/blob/5.x.x/nihod5.info.yml) with the intended release number. When this is done, you can draft a new release:
 * Create a new tag with a version number, in the form `x.x.x`. It should directly follow the latest release number.
 * The release title must be in the form `NIHOD{major version number} - {tag version}`. E.g.: `NIHOD5 - 1.2.3`.
 * In the description outline and reference all the issues addressed in the milestone for that release. (You can edit a previous release to copy/paste the template).
