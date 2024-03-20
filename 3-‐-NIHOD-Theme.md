@@ -1,11 +1,15 @@
 Now let's take a detailed look at the working structure of our NIHOD Design System theme for Drupal.
 
+:heavy_exclamation_mark: Disambiguation :heavy_exclamation_mark: - This documentation page doesn't cover the procedure for using our Design System on your site, for that, see our [documentation website](https://styleguide.od.nih.gov/quick-setup). 
+These step describe how to contribute to the development project.
+<br><br>
+
 ## Dependencies
 - [Bootstrap 5](https://www.drupal.org/project/bootstrap5)
 <br>
 
 ## Installation
-:heavy_exclamation_mark: Disambiguation :heavy_exclamation_mark: - This is not the installation procedure for using our Design System on your site. For that, see our [documentation website](https://styleguide.od.nih.gov/quick-setup). These step describe how to contribute to the development project.
+
 
 - First download and install Bootstrap theme on a fresh Drupal website.
 - Git-Clone or download the [main development branch](https://github.com/OER-WEB-TEAM/design-system--drupal-theme) of the NIHOD theme, into your Drupal website's themes folder.
