@@ -29,7 +29,7 @@ Development progress is split into separated tasks outlined in the [issues list]
 Issues are organized into [milestones](https://github.com/OER-WEB-TEAM/design-system--drupal-theme/milestones). Each milestone is intended for a specific release of the NIHOD theme. Once all the issues in the milestone are completed, a new version of the software can be released. Milestones names must start with the intended release version number, this will guarantee a chronological development effort.
 
 ### Issue Tracker
-A general overview of the project lifecycle can be found under the [Issue Tracker](https://github.com/orgs/OER-WEB-TEAM/projects/3). The default view is grouped by milestones so that the progress is displayed in a chronological order.
+A general overview of the project lifecycle can be found under the [Issue Tracker](https://github.com/orgs/OER-WEB-TEAM/projects/3). The default view is grouped by milestones so that the progress is displayed in a chronological order. The issue tracker is meant for Project Administrators to have a glimpse to all parts and resources involved in the project.
 <br><br><br>
 
 ## Release Process
