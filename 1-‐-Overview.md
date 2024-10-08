@@ -5,7 +5,7 @@ The Design-System offers a <u>prescriptive</u> approach towards web design and d
 
 ## Problem Statement
 
-Within a business reality that requires many websites and web applications to be created, managed, and maintained over long periods of time, several business and technological challenges arise:
+Within a reality that requires many websites and web applications to be created, managed, and maintained over long periods of time, several business and technological challenges arise:
 * How do we standardize our web development process for new applications/websites?
 * How do we reduce the many different technologies that permeate our existing application base?
 * How do we reduce the learning curve associated with emerging technologies for our developers/designers?
